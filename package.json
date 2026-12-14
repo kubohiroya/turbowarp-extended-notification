@@ -1,6 +1,6 @@
 {
   "name": "@kubohiroya/turbowarp-extended-notification",
-  "version": "0.8.1",
+  "version": "0.8.2",
   "description": "A TurboWarp extension for waiting on custom notifications or key presses with optional timeouts.",
   "keywords": [
     "turbowarp",
