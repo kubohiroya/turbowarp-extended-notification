@@ -14,9 +14,9 @@ A TurboWarp extension for waiting on custom notifications or key presses with op
 
 ## Runnable sample
 
-[**Open the demo in TurboWarp Editor**](https://turbowarp.org/editor?project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-extended-notification%2Fsamples%2Fwait-for-notification.sb3) · [Download the SB3](https://kubohiroya.github.io/turbowarp-extended-notification/samples/wait-for-notification.sb3)
+[**Open the demo in TurboWarp Plus Editor**](https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=en&project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-extended-notification%2Fsamples%2Fwait-for-notification.sb3) · [Download the SB3](https://kubohiroya.github.io/turbowarp-extended-notification/samples/wait-for-notification.sb3)
 
-Select **Run without sandbox**, then **Allow**, and click the green flag.
+Click the green flag.
 A second script sends sample-ready; the waiting block returns true.
 
 Editable sources and expected results: [`samples/README.md`](samples/README.md).
