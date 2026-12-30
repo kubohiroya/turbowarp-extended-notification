@@ -3,6 +3,9 @@
 // Description: Wait for custom notifications or key presses with optional timeouts.
 // By: Hiroya Kubo
 // License: MPL-2.0
+// Version: 0.8.3
+// Package: @kubohiroya/turbowarp-extended-notification
+// Repository: https://github.com/kubohiroya/turbowarp-extended-notification
 
 (function (Scratch) {
   'use strict';
@@ -274,7 +277,8 @@ var block_definitions_default = {
 				}
 			}
 		}
-	]
+	],
+	menus: { "keyMenu": { "acceptReporters": true } }
 };
 // src/i18n.ts
 var translate = (text) => Scratch.translate(text);
@@ -410,7 +414,7 @@ var ExtendedNotification = class {
 			color3: "#3F487E",
 			blocks,
 			menus: { keyMenu: {
-				acceptReporters: true,
+				...block_definitions_default.menus.keyMenu,
 				items: createKeyMenuItems()
 			} }
 		};

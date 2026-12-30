@@ -111,7 +111,7 @@ function checkPackageMetadata() {
       errors.push(`package.json ${command} must use pnpm run`);
     }
   }
-  for (const file of ['dist/extended-notification.js', 'docs/specification.md', 'CHANGELOG.md', 'README.md', 'LICENSE']) {
+  for (const file of ['dist/extended-notification.js', 'dist/extension-manifest.json', 'dist/extension-package.json', 'docs/specification.md', 'CHANGELOG.md', 'README.md', 'LICENSE']) {
     if (!packageMetadata.files?.includes(file)) errors.push(`package.json files must include ${file}`);
   }
 }
@@ -165,7 +165,7 @@ async function checkPackContents() {
     return;
   }
   const files = new Set(pack.files.map((file) => file.path));
-  for (const file of ['dist/extended-notification.js', 'docs/specification.md', 'CHANGELOG.md', 'README.md', 'LICENSE']) {
+  for (const file of ['dist/extended-notification.js', 'dist/extension-manifest.json', 'dist/extension-package.json', 'docs/specification.md', 'CHANGELOG.md', 'README.md', 'LICENSE']) {
     if (!files.has(file)) errors.push(`npm pack must include ${file}`);
   }
   if (pack.version !== packageMetadata.version) {

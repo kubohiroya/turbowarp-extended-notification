@@ -1,0 +1,72 @@
+{
+  "formatVersion": 1,
+  "id": "kubohiroyaextendednotification",
+  "blocks": [
+    {
+      "opcode": "sendNotification",
+      "blockType": "COMMAND",
+      "arguments": [
+        {
+          "id": "MESSAGE",
+          "type": "STRING"
+        }
+      ]
+    },
+    {
+      "opcode": "waitForKey",
+      "blockType": "COMMAND",
+      "arguments": [
+        {
+          "id": "KEY",
+          "type": "STRING",
+          "menu": "keyMenu"
+        }
+      ]
+    },
+    {
+      "opcode": "waitForKeyOrTimeout",
+      "blockType": "BOOLEAN",
+      "arguments": [
+        {
+          "id": "KEY",
+          "type": "STRING",
+          "menu": "keyMenu"
+        },
+        {
+          "id": "SECONDS",
+          "type": "NUMBER"
+        }
+      ]
+    },
+    {
+      "opcode": "waitForNotification",
+      "blockType": "COMMAND",
+      "arguments": [
+        {
+          "id": "MESSAGE",
+          "type": "STRING"
+        }
+      ]
+    },
+    {
+      "opcode": "waitForNotificationOrTimeout",
+      "blockType": "BOOLEAN",
+      "arguments": [
+        {
+          "id": "MESSAGE",
+          "type": "STRING"
+        },
+        {
+          "id": "SECONDS",
+          "type": "NUMBER"
+        }
+      ]
+    }
+  ],
+  "menus": [
+    {
+      "id": "keyMenu",
+      "acceptReporters": true
+    }
+  ]
+}

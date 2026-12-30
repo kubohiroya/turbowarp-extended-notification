@@ -5,18 +5,15 @@ acceptance criteria, validation results, and rollback instructions before changi
 the version.
 
 1. Compare `package.json` with `npm view @kubohiroya/turbowarp-extended-notification version`.
-2. Choose the next semantic version and update `package.json`, both lockfiles,
+2. Choose the next semantic version and update `package.json`, the lockfile,
    `CHANGELOG.md`, and every version-pinned installation URL.
-3. Run `npm ci`, `npm run check`, `npm pack --dry-run`, and
-   `npm publish --dry-run --access public`.
-4. Merge the release PR only after review and CI succeed. Confirm the merge commit
-   and the Pages deployment before publishing.
-5. Publish once with `npm publish --access public`. Never overwrite an existing
-   version.
-6. Create an annotated `vX.Y.Z` tag at the release merge commit and push it. The
-   release workflow creates the GitHub Release and attaches the JavaScript bundle
-   and ZIP archive.
-7. Verify the GitHub Release, npm dist-tag and tarball, version-pinned CDN bundle,
+3. Run `pnpm install`, `pnpm run check`, and `npm publish --dry-run --access public`.
+4. Merge the release PR only after review and CI succeed. **Merging publishes**: when
+   npm does not have the `package.json` version yet, the release workflow checks the
+   merge commit, tags it `vX.Y.Z`, creates the GitHub Release with the JavaScript
+   bundle and ZIP archive, and publishes to npm. Other merges publish nothing.
+5. Confirm that the release workflow succeeded.
+6. Verify the GitHub Release, npm dist-tag and tarball, version-pinned CDN bundle,
    and the public user-guide URL. Add the results to the Issue and close it.
 
 To roll back documentation, revert the release PR and let Pages redeploy. Published

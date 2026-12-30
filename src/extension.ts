@@ -68,7 +68,7 @@ export class ExtendedNotification implements TurboWarpExtension {
       name: translate(definitions.extensionName),
       color1: '#5B67A5', color2: '#4C5794', color3: '#3F487E',
       blocks,
-      menus: {keyMenu: {acceptReporters: true, items: createKeyMenuItems()}}
+      menus: {keyMenu: {...definitions.menus.keyMenu, items: createKeyMenuItems()}}
     };
     this.fixedEditorsDispose ??= registerFixedInputEditors(Scratch, (Scratch as unknown as {vm?: {runtime?: unknown}}).vm?.runtime, info.blocks);
     return info;
