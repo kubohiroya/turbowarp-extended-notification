@@ -51,5 +51,8 @@
         "SECONDS": {"type": "NUMBER", "defaultValue": 5}
       }
     }
-  ]
+  ],
+  "menus": {
+    "keyMenu": {"acceptReporters": true}
+  }
 }
