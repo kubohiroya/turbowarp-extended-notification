@@ -3,7 +3,7 @@
 // Description: Wait for custom notifications or key presses with optional timeouts.
 // By: Hiroya Kubo
 // License: MPL-2.0
-// Version: 0.8.3
+// Version: 0.8.4
 // Package: @kubohiroya/turbowarp-extended-notification
 // Repository: https://github.com/kubohiroya/turbowarp-extended-notification
 
