@@ -2,12 +2,38 @@
   "schemaVersion": 1,
   "productName": "TurboWarp-Extended-Notification",
   "packageType": "extension",
+  "author": {
+    "name": "Hiroya Kubo",
+    "email": "hiroya@cuc.ac.jp",
+    "url": "https://github.com/kubohiroya"
+  },
+  "repository": "kubohiroya/turbowarp-extended-notification",
   "licensePolicy": "mpl-2.0",
+  "canonicalReadme": "README.md",
+  "localizedReadmes": {
+    "ja": "README.ja.md"
+  },
+  "readme": {
+    "headings": {
+      "What it does": "Purpose",
+      "Requirements and safety": false
+    }
+  },
   "packageManager": "pnpm",
-  "homepage": "pages",
   "node": {
     "minimum": "24"
   },
+  "requiredFiles": [
+    "docs/specification.md",
+    "CHANGELOG.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "migrationChecklist": [
+    "Keep the extension ID and the block opcodes that saved projects use.",
+    "Run pnpm run check before publishing generated artifacts."
+  ],
+  "homepage": "pages",
   "extension": {
     "id": "kubohiroyaextendednotification",
     "bundle": "dist/extended-notification.js"
